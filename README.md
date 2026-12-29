@@ -31,6 +31,7 @@ Create the required circular grooves and stepped portions according to the secti
 Check the overall height of 238 mm and other specified dimensions.
 
 Apply the necessary finishing operations and save the completed 3D model.
+
 output
 <img width="1000" height="556" alt="image" src="https://github.com/user-attachments/assets/7eca319a-dcf6-4a94-ae3c-5fcc1d04678e" />
 
